@@ -1,0 +1,1347 @@
+{
+  "homeSentence": "Discover premium cars designed for performance, comfort, and innovation\u2014your perfect drive starts here.",
+  "brands": {
+    "tata": [
+      {
+        "name": "Tata Car 1",
+        "model": "TATA-101",
+        "price": "\u20b96 lakh",
+        "image": "https://example.com/images/tata_car_1.jpg"
+      },
+      {
+        "name": "Tata Car 2",
+        "model": "TATA-102",
+        "price": "\u20b97 lakh",
+        "image": "https://example.com/images/tata_car_2.jpg"
+      },
+      {
+        "name": "Tata Car 3",
+        "model": "TATA-103",
+        "price": "\u20b98 lakh",
+        "image": "https://example.com/images/tata_car_3.jpg"
+      },
+      {
+        "name": "Tata Car 4",
+        "model": "TATA-104",
+        "price": "\u20b99 lakh",
+        "image": "https://example.com/images/tata_car_4.jpg"
+      },
+      {
+        "name": "Tata Car 5",
+        "model": "TATA-105",
+        "price": "\u20b910 lakh",
+        "image": "https://example.com/images/tata_car_5.jpg"
+      },
+      {
+        "name": "Tata Car 6",
+        "model": "TATA-106",
+        "price": "\u20b911 lakh",
+        "image": "https://example.com/images/tata_car_6.jpg"
+      },
+      {
+        "name": "Tata Car 7",
+        "model": "TATA-107",
+        "price": "\u20b912 lakh",
+        "image": "https://example.com/images/tata_car_7.jpg"
+      },
+      {
+        "name": "Tata Car 8",
+        "model": "TATA-108",
+        "price": "\u20b913 lakh",
+        "image": "https://example.com/images/tata_car_8.jpg"
+      },
+      {
+        "name": "Tata Car 9",
+        "model": "TATA-109",
+        "price": "\u20b914 lakh",
+        "image": "https://example.com/images/tata_car_9.jpg"
+      },
+      {
+        "name": "Tata Car 10",
+        "model": "TATA-110",
+        "price": "\u20b915 lakh",
+        "image": "https://example.com/images/tata_car_10.jpg"
+      },
+      {
+        "name": "Tata Car 11",
+        "model": "TATA-111",
+        "price": "\u20b916 lakh",
+        "image": "https://example.com/images/tata_car_11.jpg"
+      },
+      {
+        "name": "Tata Car 12",
+        "model": "TATA-112",
+        "price": "\u20b917 lakh",
+        "image": "https://example.com/images/tata_car_12.jpg"
+      },
+      {
+        "name": "Tata Car 13",
+        "model": "TATA-113",
+        "price": "\u20b918 lakh",
+        "image": "https://example.com/images/tata_car_13.jpg"
+      },
+      {
+        "name": "Tata Car 14",
+        "model": "TATA-114",
+        "price": "\u20b919 lakh",
+        "image": "https://example.com/images/tata_car_14.jpg"
+      },
+      {
+        "name": "Tata Car 15",
+        "model": "TATA-115",
+        "price": "\u20b920 lakh",
+        "image": "https://example.com/images/tata_car_15.jpg"
+      },
+      {
+        "name": "Tata Car 16",
+        "model": "TATA-116",
+        "price": "\u20b921 lakh",
+        "image": "https://example.com/images/tata_car_16.jpg"
+      },
+      {
+        "name": "Tata Car 17",
+        "model": "TATA-117",
+        "price": "\u20b922 lakh",
+        "image": "https://example.com/images/tata_car_17.jpg"
+      },
+      {
+        "name": "Tata Car 18",
+        "model": "TATA-118",
+        "price": "\u20b923 lakh",
+        "image": "https://example.com/images/tata_car_18.jpg"
+      },
+      {
+        "name": "Tata Car 19",
+        "model": "TATA-119",
+        "price": "\u20b924 lakh",
+        "image": "https://example.com/images/tata_car_19.jpg"
+      },
+      {
+        "name": "Tata Car 20",
+        "model": "TATA-120",
+        "price": "\u20b925 lakh",
+        "image": "https://example.com/images/tata_car_20.jpg"
+      }
+    ],
+    "mahindra": [
+      {
+        "name": "Mahindra Car 1",
+        "model": "MAHINDRA-101",
+        "price": "\u20b96 lakh",
+        "image": "https://example.com/images/mahindra_car_1.jpg"
+      },
+      {
+        "name": "Mahindra Car 2",
+        "model": "MAHINDRA-102",
+        "price": "\u20b97 lakh",
+        "image": "https://example.com/images/mahindra_car_2.jpg"
+      },
+      {
+        "name": "Mahindra Car 3",
+        "model": "MAHINDRA-103",
+        "price": "\u20b98 lakh",
+        "image": "https://example.com/images/mahindra_car_3.jpg"
+      },
+      {
+        "name": "Mahindra Car 4",
+        "model": "MAHINDRA-104",
+        "price": "\u20b99 lakh",
+        "image": "https://example.com/images/mahindra_car_4.jpg"
+      },
+      {
+        "name": "Mahindra Car 5",
+        "model": "MAHINDRA-105",
+        "price": "\u20b910 lakh",
+        "image": "https://example.com/images/mahindra_car_5.jpg"
+      },
+      {
+        "name": "Mahindra Car 6",
+        "model": "MAHINDRA-106",
+        "price": "\u20b911 lakh",
+        "image": "https://example.com/images/mahindra_car_6.jpg"
+      },
+      {
+        "name": "Mahindra Car 7",
+        "model": "MAHINDRA-107",
+        "price": "\u20b912 lakh",
+        "image": "https://example.com/images/mahindra_car_7.jpg"
+      },
+      {
+        "name": "Mahindra Car 8",
+        "model": "MAHINDRA-108",
+        "price": "\u20b913 lakh",
+        "image": "https://example.com/images/mahindra_car_8.jpg"
+      },
+      {
+        "name": "Mahindra Car 9",
+        "model": "MAHINDRA-109",
+        "price": "\u20b914 lakh",
+        "image": "https://example.com/images/mahindra_car_9.jpg"
+      },
+      {
+        "name": "Mahindra Car 10",
+        "model": "MAHINDRA-110",
+        "price": "\u20b915 lakh",
+        "image": "https://example.com/images/mahindra_car_10.jpg"
+      },
+      {
+        "name": "Mahindra Car 11",
+        "model": "MAHINDRA-111",
+        "price": "\u20b916 lakh",
+        "image": "https://example.com/images/mahindra_car_11.jpg"
+      },
+      {
+        "name": "Mahindra Car 12",
+        "model": "MAHINDRA-112",
+        "price": "\u20b917 lakh",
+        "image": "https://example.com/images/mahindra_car_12.jpg"
+      },
+      {
+        "name": "Mahindra Car 13",
+        "model": "MAHINDRA-113",
+        "price": "\u20b918 lakh",
+        "image": "https://example.com/images/mahindra_car_13.jpg"
+      },
+      {
+        "name": "Mahindra Car 14",
+        "model": "MAHINDRA-114",
+        "price": "\u20b919 lakh",
+        "image": "https://example.com/images/mahindra_car_14.jpg"
+      },
+      {
+        "name": "Mahindra Car 15",
+        "model": "MAHINDRA-115",
+        "price": "\u20b920 lakh",
+        "image": "https://example.com/images/mahindra_car_15.jpg"
+      },
+      {
+        "name": "Mahindra Car 16",
+        "model": "MAHINDRA-116",
+        "price": "\u20b921 lakh",
+        "image": "https://example.com/images/mahindra_car_16.jpg"
+      },
+      {
+        "name": "Mahindra Car 17",
+        "model": "MAHINDRA-117",
+        "price": "\u20b922 lakh",
+        "image": "https://example.com/images/mahindra_car_17.jpg"
+      },
+      {
+        "name": "Mahindra Car 18",
+        "model": "MAHINDRA-118",
+        "price": "\u20b923 lakh",
+        "image": "https://example.com/images/mahindra_car_18.jpg"
+      },
+      {
+        "name": "Mahindra Car 19",
+        "model": "MAHINDRA-119",
+        "price": "\u20b924 lakh",
+        "image": "https://example.com/images/mahindra_car_19.jpg"
+      },
+      {
+        "name": "Mahindra Car 20",
+        "model": "MAHINDRA-120",
+        "price": "\u20b925 lakh",
+        "image": "https://example.com/images/mahindra_car_20.jpg"
+      }
+    ],
+    "maruti_suzuki": [
+      {
+        "name": "Maruti_suzuki Car 1",
+        "model": "MARUTI_SUZUKI-101",
+        "price": "\u20b96 lakh",
+        "image": "https://example.com/images/maruti_suzuki_car_1.jpg"
+      },
+      {
+        "name": "Maruti_suzuki Car 2",
+        "model": "MARUTI_SUZUKI-102",
+        "price": "\u20b97 lakh",
+        "image": "https://example.com/images/maruti_suzuki_car_2.jpg"
+      },
+      {
+        "name": "Maruti_suzuki Car 3",
+        "model": "MARUTI_SUZUKI-103",
+        "price": "\u20b98 lakh",
+        "image": "https://example.com/images/maruti_suzuki_car_3.jpg"
+      },
+      {
+        "name": "Maruti_suzuki Car 4",
+        "model": "MARUTI_SUZUKI-104",
+        "price": "\u20b99 lakh",
+        "image": "https://example.com/images/maruti_suzuki_car_4.jpg"
+      },
+      {
+        "name": "Maruti_suzuki Car 5",
+        "model": "MARUTI_SUZUKI-105",
+        "price": "\u20b910 lakh",
+        "image": "https://example.com/images/maruti_suzuki_car_5.jpg"
+      },
+      {
+        "name": "Maruti_suzuki Car 6",
+        "model": "MARUTI_SUZUKI-106",
+        "price": "\u20b911 lakh",
+        "image": "https://example.com/images/maruti_suzuki_car_6.jpg"
+      },
+      {
+        "name": "Maruti_suzuki Car 7",
+        "model": "MARUTI_SUZUKI-107",
+        "price": "\u20b912 lakh",
+        "image": "https://example.com/images/maruti_suzuki_car_7.jpg"
+      },
+      {
+        "name": "Maruti_suzuki Car 8",
+        "model": "MARUTI_SUZUKI-108",
+        "price": "\u20b913 lakh",
+        "image": "https://example.com/images/maruti_suzuki_car_8.jpg"
+      },
+      {
+        "name": "Maruti_suzuki Car 9",
+        "model": "MARUTI_SUZUKI-109",
+        "price": "\u20b914 lakh",
+        "image": "https://example.com/images/maruti_suzuki_car_9.jpg"
+      },
+      {
+        "name": "Maruti_suzuki Car 10",
+        "model": "MARUTI_SUZUKI-110",
+        "price": "\u20b915 lakh",
+        "image": "https://example.com/images/maruti_suzuki_car_10.jpg"
+      },
+      {
+        "name": "Maruti_suzuki Car 11",
+        "model": "MARUTI_SUZUKI-111",
+        "price": "\u20b916 lakh",
+        "image": "https://example.com/images/maruti_suzuki_car_11.jpg"
+      },
+      {
+        "name": "Maruti_suzuki Car 12",
+        "model": "MARUTI_SUZUKI-112",
+        "price": "\u20b917 lakh",
+        "image": "https://example.com/images/maruti_suzuki_car_12.jpg"
+      },
+      {
+        "name": "Maruti_suzuki Car 13",
+        "model": "MARUTI_SUZUKI-113",
+        "price": "\u20b918 lakh",
+        "image": "https://example.com/images/maruti_suzuki_car_13.jpg"
+      },
+      {
+        "name": "Maruti_suzuki Car 14",
+        "model": "MARUTI_SUZUKI-114",
+        "price": "\u20b919 lakh",
+        "image": "https://example.com/images/maruti_suzuki_car_14.jpg"
+      },
+      {
+        "name": "Maruti_suzuki Car 15",
+        "model": "MARUTI_SUZUKI-115",
+        "price": "\u20b920 lakh",
+        "image": "https://example.com/images/maruti_suzuki_car_15.jpg"
+      },
+      {
+        "name": "Maruti_suzuki Car 16",
+        "model": "MARUTI_SUZUKI-116",
+        "price": "\u20b921 lakh",
+        "image": "https://example.com/images/maruti_suzuki_car_16.jpg"
+      },
+      {
+        "name": "Maruti_suzuki Car 17",
+        "model": "MARUTI_SUZUKI-117",
+        "price": "\u20b922 lakh",
+        "image": "https://example.com/images/maruti_suzuki_car_17.jpg"
+      },
+      {
+        "name": "Maruti_suzuki Car 18",
+        "model": "MARUTI_SUZUKI-118",
+        "price": "\u20b923 lakh",
+        "image": "https://example.com/images/maruti_suzuki_car_18.jpg"
+      },
+      {
+        "name": "Maruti_suzuki Car 19",
+        "model": "MARUTI_SUZUKI-119",
+        "price": "\u20b924 lakh",
+        "image": "https://example.com/images/maruti_suzuki_car_19.jpg"
+      },
+      {
+        "name": "Maruti_suzuki Car 20",
+        "model": "MARUTI_SUZUKI-120",
+        "price": "\u20b925 lakh",
+        "image": "https://example.com/images/maruti_suzuki_car_20.jpg"
+      }
+    ],
+    "hyundai": [
+      {
+        "name": "Hyundai Car 1",
+        "model": "HYUNDAI-101",
+        "price": "\u20b96 lakh",
+        "image": "https://example.com/images/hyundai_car_1.jpg"
+      },
+      {
+        "name": "Hyundai Car 2",
+        "model": "HYUNDAI-102",
+        "price": "\u20b97 lakh",
+        "image": "https://example.com/images/hyundai_car_2.jpg"
+      },
+      {
+        "name": "Hyundai Car 3",
+        "model": "HYUNDAI-103",
+        "price": "\u20b98 lakh",
+        "image": "https://example.com/images/hyundai_car_3.jpg"
+      },
+      {
+        "name": "Hyundai Car 4",
+        "model": "HYUNDAI-104",
+        "price": "\u20b99 lakh",
+        "image": "https://example.com/images/hyundai_car_4.jpg"
+      },
+      {
+        "name": "Hyundai Car 5",
+        "model": "HYUNDAI-105",
+        "price": "\u20b910 lakh",
+        "image": "https://example.com/images/hyundai_car_5.jpg"
+      },
+      {
+        "name": "Hyundai Car 6",
+        "model": "HYUNDAI-106",
+        "price": "\u20b911 lakh",
+        "image": "https://example.com/images/hyundai_car_6.jpg"
+      },
+      {
+        "name": "Hyundai Car 7",
+        "model": "HYUNDAI-107",
+        "price": "\u20b912 lakh",
+        "image": "https://example.com/images/hyundai_car_7.jpg"
+      },
+      {
+        "name": "Hyundai Car 8",
+        "model": "HYUNDAI-108",
+        "price": "\u20b913 lakh",
+        "image": "https://example.com/images/hyundai_car_8.jpg"
+      },
+      {
+        "name": "Hyundai Car 9",
+        "model": "HYUNDAI-109",
+        "price": "\u20b914 lakh",
+        "image": "https://example.com/images/hyundai_car_9.jpg"
+      },
+      {
+        "name": "Hyundai Car 10",
+        "model": "HYUNDAI-110",
+        "price": "\u20b915 lakh",
+        "image": "https://example.com/images/hyundai_car_10.jpg"
+      },
+      {
+        "name": "Hyundai Car 11",
+        "model": "HYUNDAI-111",
+        "price": "\u20b916 lakh",
+        "image": "https://example.com/images/hyundai_car_11.jpg"
+      },
+      {
+        "name": "Hyundai Car 12",
+        "model": "HYUNDAI-112",
+        "price": "\u20b917 lakh",
+        "image": "https://example.com/images/hyundai_car_12.jpg"
+      },
+      {
+        "name": "Hyundai Car 13",
+        "model": "HYUNDAI-113",
+        "price": "\u20b918 lakh",
+        "image": "https://example.com/images/hyundai_car_13.jpg"
+      },
+      {
+        "name": "Hyundai Car 14",
+        "model": "HYUNDAI-114",
+        "price": "\u20b919 lakh",
+        "image": "https://example.com/images/hyundai_car_14.jpg"
+      },
+      {
+        "name": "Hyundai Car 15",
+        "model": "HYUNDAI-115",
+        "price": "\u20b920 lakh",
+        "image": "https://example.com/images/hyundai_car_15.jpg"
+      },
+      {
+        "name": "Hyundai Car 16",
+        "model": "HYUNDAI-116",
+        "price": "\u20b921 lakh",
+        "image": "https://example.com/images/hyundai_car_16.jpg"
+      },
+      {
+        "name": "Hyundai Car 17",
+        "model": "HYUNDAI-117",
+        "price": "\u20b922 lakh",
+        "image": "https://example.com/images/hyundai_car_17.jpg"
+      },
+      {
+        "name": "Hyundai Car 18",
+        "model": "HYUNDAI-118",
+        "price": "\u20b923 lakh",
+        "image": "https://example.com/images/hyundai_car_18.jpg"
+      },
+      {
+        "name": "Hyundai Car 19",
+        "model": "HYUNDAI-119",
+        "price": "\u20b924 lakh",
+        "image": "https://example.com/images/hyundai_car_19.jpg"
+      },
+      {
+        "name": "Hyundai Car 20",
+        "model": "HYUNDAI-120",
+        "price": "\u20b925 lakh",
+        "image": "https://example.com/images/hyundai_car_20.jpg"
+      }
+    ],
+    "toyota": [
+      {
+        "name": "Toyota Car 1",
+        "model": "TOYOTA-101",
+        "price": "\u20b96 lakh",
+        "image": "https://example.com/images/toyota_car_1.jpg"
+      },
+      {
+        "name": "Toyota Car 2",
+        "model": "TOYOTA-102",
+        "price": "\u20b97 lakh",
+        "image": "https://example.com/images/toyota_car_2.jpg"
+      },
+      {
+        "name": "Toyota Car 3",
+        "model": "TOYOTA-103",
+        "price": "\u20b98 lakh",
+        "image": "https://example.com/images/toyota_car_3.jpg"
+      },
+      {
+        "name": "Toyota Car 4",
+        "model": "TOYOTA-104",
+        "price": "\u20b99 lakh",
+        "image": "https://example.com/images/toyota_car_4.jpg"
+      },
+      {
+        "name": "Toyota Car 5",
+        "model": "TOYOTA-105",
+        "price": "\u20b910 lakh",
+        "image": "https://example.com/images/toyota_car_5.jpg"
+      },
+      {
+        "name": "Toyota Car 6",
+        "model": "TOYOTA-106",
+        "price": "\u20b911 lakh",
+        "image": "https://example.com/images/toyota_car_6.jpg"
+      },
+      {
+        "name": "Toyota Car 7",
+        "model": "TOYOTA-107",
+        "price": "\u20b912 lakh",
+        "image": "https://example.com/images/toyota_car_7.jpg"
+      },
+      {
+        "name": "Toyota Car 8",
+        "model": "TOYOTA-108",
+        "price": "\u20b913 lakh",
+        "image": "https://example.com/images/toyota_car_8.jpg"
+      },
+      {
+        "name": "Toyota Car 9",
+        "model": "TOYOTA-109",
+        "price": "\u20b914 lakh",
+        "image": "https://example.com/images/toyota_car_9.jpg"
+      },
+      {
+        "name": "Toyota Car 10",
+        "model": "TOYOTA-110",
+        "price": "\u20b915 lakh",
+        "image": "https://example.com/images/toyota_car_10.jpg"
+      },
+      {
+        "name": "Toyota Car 11",
+        "model": "TOYOTA-111",
+        "price": "\u20b916 lakh",
+        "image": "https://example.com/images/toyota_car_11.jpg"
+      },
+      {
+        "name": "Toyota Car 12",
+        "model": "TOYOTA-112",
+        "price": "\u20b917 lakh",
+        "image": "https://example.com/images/toyota_car_12.jpg"
+      },
+      {
+        "name": "Toyota Car 13",
+        "model": "TOYOTA-113",
+        "price": "\u20b918 lakh",
+        "image": "https://example.com/images/toyota_car_13.jpg"
+      },
+      {
+        "name": "Toyota Car 14",
+        "model": "TOYOTA-114",
+        "price": "\u20b919 lakh",
+        "image": "https://example.com/images/toyota_car_14.jpg"
+      },
+      {
+        "name": "Toyota Car 15",
+        "model": "TOYOTA-115",
+        "price": "\u20b920 lakh",
+        "image": "https://example.com/images/toyota_car_15.jpg"
+      },
+      {
+        "name": "Toyota Car 16",
+        "model": "TOYOTA-116",
+        "price": "\u20b921 lakh",
+        "image": "https://example.com/images/toyota_car_16.jpg"
+      },
+      {
+        "name": "Toyota Car 17",
+        "model": "TOYOTA-117",
+        "price": "\u20b922 lakh",
+        "image": "https://example.com/images/toyota_car_17.jpg"
+      },
+      {
+        "name": "Toyota Car 18",
+        "model": "TOYOTA-118",
+        "price": "\u20b923 lakh",
+        "image": "https://example.com/images/toyota_car_18.jpg"
+      },
+      {
+        "name": "Toyota Car 19",
+        "model": "TOYOTA-119",
+        "price": "\u20b924 lakh",
+        "image": "https://example.com/images/toyota_car_19.jpg"
+      },
+      {
+        "name": "Toyota Car 20",
+        "model": "TOYOTA-120",
+        "price": "\u20b925 lakh",
+        "image": "https://example.com/images/toyota_car_20.jpg"
+      }
+    ],
+    "kia": [
+      {
+        "name": "Kia Car 1",
+        "model": "KIA-101",
+        "price": "\u20b96 lakh",
+        "image": "https://example.com/images/kia_car_1.jpg"
+      },
+      {
+        "name": "Kia Car 2",
+        "model": "KIA-102",
+        "price": "\u20b97 lakh",
+        "image": "https://example.com/images/kia_car_2.jpg"
+      },
+      {
+        "name": "Kia Car 3",
+        "model": "KIA-103",
+        "price": "\u20b98 lakh",
+        "image": "https://example.com/images/kia_car_3.jpg"
+      },
+      {
+        "name": "Kia Car 4",
+        "model": "KIA-104",
+        "price": "\u20b99 lakh",
+        "image": "https://example.com/images/kia_car_4.jpg"
+      },
+      {
+        "name": "Kia Car 5",
+        "model": "KIA-105",
+        "price": "\u20b910 lakh",
+        "image": "https://example.com/images/kia_car_5.jpg"
+      },
+      {
+        "name": "Kia Car 6",
+        "model": "KIA-106",
+        "price": "\u20b911 lakh",
+        "image": "https://example.com/images/kia_car_6.jpg"
+      },
+      {
+        "name": "Kia Car 7",
+        "model": "KIA-107",
+        "price": "\u20b912 lakh",
+        "image": "https://example.com/images/kia_car_7.jpg"
+      },
+      {
+        "name": "Kia Car 8",
+        "model": "KIA-108",
+        "price": "\u20b913 lakh",
+        "image": "https://example.com/images/kia_car_8.jpg"
+      },
+      {
+        "name": "Kia Car 9",
+        "model": "KIA-109",
+        "price": "\u20b914 lakh",
+        "image": "https://example.com/images/kia_car_9.jpg"
+      },
+      {
+        "name": "Kia Car 10",
+        "model": "KIA-110",
+        "price": "\u20b915 lakh",
+        "image": "https://example.com/images/kia_car_10.jpg"
+      },
+      {
+        "name": "Kia Car 11",
+        "model": "KIA-111",
+        "price": "\u20b916 lakh",
+        "image": "https://example.com/images/kia_car_11.jpg"
+      },
+      {
+        "name": "Kia Car 12",
+        "model": "KIA-112",
+        "price": "\u20b917 lakh",
+        "image": "https://example.com/images/kia_car_12.jpg"
+      },
+      {
+        "name": "Kia Car 13",
+        "model": "KIA-113",
+        "price": "\u20b918 lakh",
+        "image": "https://example.com/images/kia_car_13.jpg"
+      },
+      {
+        "name": "Kia Car 14",
+        "model": "KIA-114",
+        "price": "\u20b919 lakh",
+        "image": "https://example.com/images/kia_car_14.jpg"
+      },
+      {
+        "name": "Kia Car 15",
+        "model": "KIA-115",
+        "price": "\u20b920 lakh",
+        "image": "https://example.com/images/kia_car_15.jpg"
+      },
+      {
+        "name": "Kia Car 16",
+        "model": "KIA-116",
+        "price": "\u20b921 lakh",
+        "image": "https://example.com/images/kia_car_16.jpg"
+      },
+      {
+        "name": "Kia Car 17",
+        "model": "KIA-117",
+        "price": "\u20b922 lakh",
+        "image": "https://example.com/images/kia_car_17.jpg"
+      },
+      {
+        "name": "Kia Car 18",
+        "model": "KIA-118",
+        "price": "\u20b923 lakh",
+        "image": "https://example.com/images/kia_car_18.jpg"
+      },
+      {
+        "name": "Kia Car 19",
+        "model": "KIA-119",
+        "price": "\u20b924 lakh",
+        "image": "https://example.com/images/kia_car_19.jpg"
+      },
+      {
+        "name": "Kia Car 20",
+        "model": "KIA-120",
+        "price": "\u20b925 lakh",
+        "image": "https://example.com/images/kia_car_20.jpg"
+      }
+    ],
+    "bmw": [
+      {
+        "name": "Bmw Car 1",
+        "model": "BMW-101",
+        "price": "\u20b96 lakh",
+        "image": "https://example.com/images/bmw_car_1.jpg"
+      },
+      {
+        "name": "Bmw Car 2",
+        "model": "BMW-102",
+        "price": "\u20b97 lakh",
+        "image": "https://example.com/images/bmw_car_2.jpg"
+      },
+      {
+        "name": "Bmw Car 3",
+        "model": "BMW-103",
+        "price": "\u20b98 lakh",
+        "image": "https://example.com/images/bmw_car_3.jpg"
+      },
+      {
+        "name": "Bmw Car 4",
+        "model": "BMW-104",
+        "price": "\u20b99 lakh",
+        "image": "https://example.com/images/bmw_car_4.jpg"
+      },
+      {
+        "name": "Bmw Car 5",
+        "model": "BMW-105",
+        "price": "\u20b910 lakh",
+        "image": "https://example.com/images/bmw_car_5.jpg"
+      },
+      {
+        "name": "Bmw Car 6",
+        "model": "BMW-106",
+        "price": "\u20b911 lakh",
+        "image": "https://example.com/images/bmw_car_6.jpg"
+      },
+      {
+        "name": "Bmw Car 7",
+        "model": "BMW-107",
+        "price": "\u20b912 lakh",
+        "image": "https://example.com/images/bmw_car_7.jpg"
+      },
+      {
+        "name": "Bmw Car 8",
+        "model": "BMW-108",
+        "price": "\u20b913 lakh",
+        "image": "https://example.com/images/bmw_car_8.jpg"
+      },
+      {
+        "name": "Bmw Car 9",
+        "model": "BMW-109",
+        "price": "\u20b914 lakh",
+        "image": "https://example.com/images/bmw_car_9.jpg"
+      },
+      {
+        "name": "Bmw Car 10",
+        "model": "BMW-110",
+        "price": "\u20b915 lakh",
+        "image": "https://example.com/images/bmw_car_10.jpg"
+      },
+      {
+        "name": "Bmw Car 11",
+        "model": "BMW-111",
+        "price": "\u20b916 lakh",
+        "image": "https://example.com/images/bmw_car_11.jpg"
+      },
+      {
+        "name": "Bmw Car 12",
+        "model": "BMW-112",
+        "price": "\u20b917 lakh",
+        "image": "https://example.com/images/bmw_car_12.jpg"
+      },
+      {
+        "name": "Bmw Car 13",
+        "model": "BMW-113",
+        "price": "\u20b918 lakh",
+        "image": "https://example.com/images/bmw_car_13.jpg"
+      },
+      {
+        "name": "Bmw Car 14",
+        "model": "BMW-114",
+        "price": "\u20b919 lakh",
+        "image": "https://example.com/images/bmw_car_14.jpg"
+      },
+      {
+        "name": "Bmw Car 15",
+        "model": "BMW-115",
+        "price": "\u20b920 lakh",
+        "image": "https://example.com/images/bmw_car_15.jpg"
+      },
+      {
+        "name": "Bmw Car 16",
+        "model": "BMW-116",
+        "price": "\u20b921 lakh",
+        "image": "https://example.com/images/bmw_car_16.jpg"
+      },
+      {
+        "name": "Bmw Car 17",
+        "model": "BMW-117",
+        "price": "\u20b922 lakh",
+        "image": "https://example.com/images/bmw_car_17.jpg"
+      },
+      {
+        "name": "Bmw Car 18",
+        "model": "BMW-118",
+        "price": "\u20b923 lakh",
+        "image": "https://example.com/images/bmw_car_18.jpg"
+      },
+      {
+        "name": "Bmw Car 19",
+        "model": "BMW-119",
+        "price": "\u20b924 lakh",
+        "image": "https://example.com/images/bmw_car_19.jpg"
+      },
+      {
+        "name": "Bmw Car 20",
+        "model": "BMW-120",
+        "price": "\u20b925 lakh",
+        "image": "https://example.com/images/bmw_car_20.jpg"
+      }
+    ],
+    "skoda": [
+      {
+        "name": "Skoda Car 1",
+        "model": "SKODA-101",
+        "price": "\u20b96 lakh",
+        "image": "https://example.com/images/skoda_car_1.jpg"
+      },
+      {
+        "name": "Skoda Car 2",
+        "model": "SKODA-102",
+        "price": "\u20b97 lakh",
+        "image": "https://example.com/images/skoda_car_2.jpg"
+      },
+      {
+        "name": "Skoda Car 3",
+        "model": "SKODA-103",
+        "price": "\u20b98 lakh",
+        "image": "https://example.com/images/skoda_car_3.jpg"
+      },
+      {
+        "name": "Skoda Car 4",
+        "model": "SKODA-104",
+        "price": "\u20b99 lakh",
+        "image": "https://example.com/images/skoda_car_4.jpg"
+      },
+      {
+        "name": "Skoda Car 5",
+        "model": "SKODA-105",
+        "price": "\u20b910 lakh",
+        "image": "https://example.com/images/skoda_car_5.jpg"
+      },
+      {
+        "name": "Skoda Car 6",
+        "model": "SKODA-106",
+        "price": "\u20b911 lakh",
+        "image": "https://example.com/images/skoda_car_6.jpg"
+      },
+      {
+        "name": "Skoda Car 7",
+        "model": "SKODA-107",
+        "price": "\u20b912 lakh",
+        "image": "https://example.com/images/skoda_car_7.jpg"
+      },
+      {
+        "name": "Skoda Car 8",
+        "model": "SKODA-108",
+        "price": "\u20b913 lakh",
+        "image": "https://example.com/images/skoda_car_8.jpg"
+      },
+      {
+        "name": "Skoda Car 9",
+        "model": "SKODA-109",
+        "price": "\u20b914 lakh",
+        "image": "https://example.com/images/skoda_car_9.jpg"
+      },
+      {
+        "name": "Skoda Car 10",
+        "model": "SKODA-110",
+        "price": "\u20b915 lakh",
+        "image": "https://example.com/images/skoda_car_10.jpg"
+      },
+      {
+        "name": "Skoda Car 11",
+        "model": "SKODA-111",
+        "price": "\u20b916 lakh",
+        "image": "https://example.com/images/skoda_car_11.jpg"
+      },
+      {
+        "name": "Skoda Car 12",
+        "model": "SKODA-112",
+        "price": "\u20b917 lakh",
+        "image": "https://example.com/images/skoda_car_12.jpg"
+      },
+      {
+        "name": "Skoda Car 13",
+        "model": "SKODA-113",
+        "price": "\u20b918 lakh",
+        "image": "https://example.com/images/skoda_car_13.jpg"
+      },
+      {
+        "name": "Skoda Car 14",
+        "model": "SKODA-114",
+        "price": "\u20b919 lakh",
+        "image": "https://example.com/images/skoda_car_14.jpg"
+      },
+      {
+        "name": "Skoda Car 15",
+        "model": "SKODA-115",
+        "price": "\u20b920 lakh",
+        "image": "https://example.com/images/skoda_car_15.jpg"
+      },
+      {
+        "name": "Skoda Car 16",
+        "model": "SKODA-116",
+        "price": "\u20b921 lakh",
+        "image": "https://example.com/images/skoda_car_16.jpg"
+      },
+      {
+        "name": "Skoda Car 17",
+        "model": "SKODA-117",
+        "price": "\u20b922 lakh",
+        "image": "https://example.com/images/skoda_car_17.jpg"
+      },
+      {
+        "name": "Skoda Car 18",
+        "model": "SKODA-118",
+        "price": "\u20b923 lakh",
+        "image": "https://example.com/images/skoda_car_18.jpg"
+      },
+      {
+        "name": "Skoda Car 19",
+        "model": "SKODA-119",
+        "price": "\u20b924 lakh",
+        "image": "https://example.com/images/skoda_car_19.jpg"
+      },
+      {
+        "name": "Skoda Car 20",
+        "model": "SKODA-120",
+        "price": "\u20b925 lakh",
+        "image": "https://example.com/images/skoda_car_20.jpg"
+      }
+    ],
+    "land_rover": [
+      {
+        "name": "Land_rover Car 1",
+        "model": "LAND_ROVER-101",
+        "price": "\u20b96 lakh",
+        "image": "https://example.com/images/land_rover_car_1.jpg"
+      },
+      {
+        "name": "Land_rover Car 2",
+        "model": "LAND_ROVER-102",
+        "price": "\u20b97 lakh",
+        "image": "https://example.com/images/land_rover_car_2.jpg"
+      },
+      {
+        "name": "Land_rover Car 3",
+        "model": "LAND_ROVER-103",
+        "price": "\u20b98 lakh",
+        "image": "https://example.com/images/land_rover_car_3.jpg"
+      },
+      {
+        "name": "Land_rover Car 4",
+        "model": "LAND_ROVER-104",
+        "price": "\u20b99 lakh",
+        "image": "https://example.com/images/land_rover_car_4.jpg"
+      },
+      {
+        "name": "Land_rover Car 5",
+        "model": "LAND_ROVER-105",
+        "price": "\u20b910 lakh",
+        "image": "https://example.com/images/land_rover_car_5.jpg"
+      },
+      {
+        "name": "Land_rover Car 6",
+        "model": "LAND_ROVER-106",
+        "price": "\u20b911 lakh",
+        "image": "https://example.com/images/land_rover_car_6.jpg"
+      },
+      {
+        "name": "Land_rover Car 7",
+        "model": "LAND_ROVER-107",
+        "price": "\u20b912 lakh",
+        "image": "https://example.com/images/land_rover_car_7.jpg"
+      },
+      {
+        "name": "Land_rover Car 8",
+        "model": "LAND_ROVER-108",
+        "price": "\u20b913 lakh",
+        "image": "https://example.com/images/land_rover_car_8.jpg"
+      },
+      {
+        "name": "Land_rover Car 9",
+        "model": "LAND_ROVER-109",
+        "price": "\u20b914 lakh",
+        "image": "https://example.com/images/land_rover_car_9.jpg"
+      },
+      {
+        "name": "Land_rover Car 10",
+        "model": "LAND_ROVER-110",
+        "price": "\u20b915 lakh",
+        "image": "https://example.com/images/land_rover_car_10.jpg"
+      },
+      {
+        "name": "Land_rover Car 11",
+        "model": "LAND_ROVER-111",
+        "price": "\u20b916 lakh",
+        "image": "https://example.com/images/land_rover_car_11.jpg"
+      },
+      {
+        "name": "Land_rover Car 12",
+        "model": "LAND_ROVER-112",
+        "price": "\u20b917 lakh",
+        "image": "https://example.com/images/land_rover_car_12.jpg"
+      },
+      {
+        "name": "Land_rover Car 13",
+        "model": "LAND_ROVER-113",
+        "price": "\u20b918 lakh",
+        "image": "https://example.com/images/land_rover_car_13.jpg"
+      },
+      {
+        "name": "Land_rover Car 14",
+        "model": "LAND_ROVER-114",
+        "price": "\u20b919 lakh",
+        "image": "https://example.com/images/land_rover_car_14.jpg"
+      },
+      {
+        "name": "Land_rover Car 15",
+        "model": "LAND_ROVER-115",
+        "price": "\u20b920 lakh",
+        "image": "https://example.com/images/land_rover_car_15.jpg"
+      },
+      {
+        "name": "Land_rover Car 16",
+        "model": "LAND_ROVER-116",
+        "price": "\u20b921 lakh",
+        "image": "https://example.com/images/land_rover_car_16.jpg"
+      },
+      {
+        "name": "Land_rover Car 17",
+        "model": "LAND_ROVER-117",
+        "price": "\u20b922 lakh",
+        "image": "https://example.com/images/land_rover_car_17.jpg"
+      },
+      {
+        "name": "Land_rover Car 18",
+        "model": "LAND_ROVER-118",
+        "price": "\u20b923 lakh",
+        "image": "https://example.com/images/land_rover_car_18.jpg"
+      },
+      {
+        "name": "Land_rover Car 19",
+        "model": "LAND_ROVER-119",
+        "price": "\u20b924 lakh",
+        "image": "https://example.com/images/land_rover_car_19.jpg"
+      },
+      {
+        "name": "Land_rover Car 20",
+        "model": "LAND_ROVER-120",
+        "price": "\u20b925 lakh",
+        "image": "https://example.com/images/land_rover_car_20.jpg"
+      }
+    ],
+    "audi": [
+      {
+        "name": "Audi Car 1",
+        "model": "AUDI-101",
+        "price": "\u20b96 lakh",
+        "image": "https://example.com/images/audi_car_1.jpg"
+      },
+      {
+        "name": "Audi Car 2",
+        "model": "AUDI-102",
+        "price": "\u20b97 lakh",
+        "image": "https://example.com/images/audi_car_2.jpg"
+      },
+      {
+        "name": "Audi Car 3",
+        "model": "AUDI-103",
+        "price": "\u20b98 lakh",
+        "image": "https://example.com/images/audi_car_3.jpg"
+      },
+      {
+        "name": "Audi Car 4",
+        "model": "AUDI-104",
+        "price": "\u20b99 lakh",
+        "image": "https://example.com/images/audi_car_4.jpg"
+      },
+      {
+        "name": "Audi Car 5",
+        "model": "AUDI-105",
+        "price": "\u20b910 lakh",
+        "image": "https://example.com/images/audi_car_5.jpg"
+      },
+      {
+        "name": "Audi Car 6",
+        "model": "AUDI-106",
+        "price": "\u20b911 lakh",
+        "image": "https://example.com/images/audi_car_6.jpg"
+      },
+      {
+        "name": "Audi Car 7",
+        "model": "AUDI-107",
+        "price": "\u20b912 lakh",
+        "image": "https://example.com/images/audi_car_7.jpg"
+      },
+      {
+        "name": "Audi Car 8",
+        "model": "AUDI-108",
+        "price": "\u20b913 lakh",
+        "image": "https://example.com/images/audi_car_8.jpg"
+      },
+      {
+        "name": "Audi Car 9",
+        "model": "AUDI-109",
+        "price": "\u20b914 lakh",
+        "image": "https://example.com/images/audi_car_9.jpg"
+      },
+      {
+        "name": "Audi Car 10",
+        "model": "AUDI-110",
+        "price": "\u20b915 lakh",
+        "image": "https://example.com/images/audi_car_10.jpg"
+      },
+      {
+        "name": "Audi Car 11",
+        "model": "AUDI-111",
+        "price": "\u20b916 lakh",
+        "image": "https://example.com/images/audi_car_11.jpg"
+      },
+      {
+        "name": "Audi Car 12",
+        "model": "AUDI-112",
+        "price": "\u20b917 lakh",
+        "image": "https://example.com/images/audi_car_12.jpg"
+      },
+      {
+        "name": "Audi Car 13",
+        "model": "AUDI-113",
+        "price": "\u20b918 lakh",
+        "image": "https://example.com/images/audi_car_13.jpg"
+      },
+      {
+        "name": "Audi Car 14",
+        "model": "AUDI-114",
+        "price": "\u20b919 lakh",
+        "image": "https://example.com/images/audi_car_14.jpg"
+      },
+      {
+        "name": "Audi Car 15",
+        "model": "AUDI-115",
+        "price": "\u20b920 lakh",
+        "image": "https://example.com/images/audi_car_15.jpg"
+      },
+      {
+        "name": "Audi Car 16",
+        "model": "AUDI-116",
+        "price": "\u20b921 lakh",
+        "image": "https://example.com/images/audi_car_16.jpg"
+      },
+      {
+        "name": "Audi Car 17",
+        "model": "AUDI-117",
+        "price": "\u20b922 lakh",
+        "image": "https://example.com/images/audi_car_17.jpg"
+      },
+      {
+        "name": "Audi Car 18",
+        "model": "AUDI-118",
+        "price": "\u20b923 lakh",
+        "image": "https://example.com/images/audi_car_18.jpg"
+      },
+      {
+        "name": "Audi Car 19",
+        "model": "AUDI-119",
+        "price": "\u20b924 lakh",
+        "image": "https://example.com/images/audi_car_19.jpg"
+      },
+      {
+        "name": "Audi Car 20",
+        "model": "AUDI-120",
+        "price": "\u20b925 lakh",
+        "image": "https://example.com/images/audi_car_20.jpg"
+      }
+    ],
+    "mercedes": [
+      {
+        "name": "Mercedes Car 1",
+        "model": "MERCEDES-101",
+        "price": "\u20b96 lakh",
+        "image": "https://example.com/images/mercedes_car_1.jpg"
+      },
+      {
+        "name": "Mercedes Car 2",
+        "model": "MERCEDES-102",
+        "price": "\u20b97 lakh",
+        "image": "https://example.com/images/mercedes_car_2.jpg"
+      },
+      {
+        "name": "Mercedes Car 3",
+        "model": "MERCEDES-103",
+        "price": "\u20b98 lakh",
+        "image": "https://example.com/images/mercedes_car_3.jpg"
+      },
+      {
+        "name": "Mercedes Car 4",
+        "model": "MERCEDES-104",
+        "price": "\u20b99 lakh",
+        "image": "https://example.com/images/mercedes_car_4.jpg"
+      },
+      {
+        "name": "Mercedes Car 5",
+        "model": "MERCEDES-105",
+        "price": "\u20b910 lakh",
+        "image": "https://example.com/images/mercedes_car_5.jpg"
+      },
+      {
+        "name": "Mercedes Car 6",
+        "model": "MERCEDES-106",
+        "price": "\u20b911 lakh",
+        "image": "https://example.com/images/mercedes_car_6.jpg"
+      },
+      {
+        "name": "Mercedes Car 7",
+        "model": "MERCEDES-107",
+        "price": "\u20b912 lakh",
+        "image": "https://example.com/images/mercedes_car_7.jpg"
+      },
+      {
+        "name": "Mercedes Car 8",
+        "model": "MERCEDES-108",
+        "price": "\u20b913 lakh",
+        "image": "https://example.com/images/mercedes_car_8.jpg"
+      },
+      {
+        "name": "Mercedes Car 9",
+        "model": "MERCEDES-109",
+        "price": "\u20b914 lakh",
+        "image": "https://example.com/images/mercedes_car_9.jpg"
+      },
+      {
+        "name": "Mercedes Car 10",
+        "model": "MERCEDES-110",
+        "price": "\u20b915 lakh",
+        "image": "https://example.com/images/mercedes_car_10.jpg"
+      },
+      {
+        "name": "Mercedes Car 11",
+        "model": "MERCEDES-111",
+        "price": "\u20b916 lakh",
+        "image": "https://example.com/images/mercedes_car_11.jpg"
+      },
+      {
+        "name": "Mercedes Car 12",
+        "model": "MERCEDES-112",
+        "price": "\u20b917 lakh",
+        "image": "https://example.com/images/mercedes_car_12.jpg"
+      },
+      {
+        "name": "Mercedes Car 13",
+        "model": "MERCEDES-113",
+        "price": "\u20b918 lakh",
+        "image": "https://example.com/images/mercedes_car_13.jpg"
+      },
+      {
+        "name": "Mercedes Car 14",
+        "model": "MERCEDES-114",
+        "price": "\u20b919 lakh",
+        "image": "https://example.com/images/mercedes_car_14.jpg"
+      },
+      {
+        "name": "Mercedes Car 15",
+        "model": "MERCEDES-115",
+        "price": "\u20b920 lakh",
+        "image": "https://example.com/images/mercedes_car_15.jpg"
+      },
+      {
+        "name": "Mercedes Car 16",
+        "model": "MERCEDES-116",
+        "price": "\u20b921 lakh",
+        "image": "https://example.com/images/mercedes_car_16.jpg"
+      },
+      {
+        "name": "Mercedes Car 17",
+        "model": "MERCEDES-117",
+        "price": "\u20b922 lakh",
+        "image": "https://example.com/images/mercedes_car_17.jpg"
+      },
+      {
+        "name": "Mercedes Car 18",
+        "model": "MERCEDES-118",
+        "price": "\u20b923 lakh",
+        "image": "https://example.com/images/mercedes_car_18.jpg"
+      },
+      {
+        "name": "Mercedes Car 19",
+        "model": "MERCEDES-119",
+        "price": "\u20b924 lakh",
+        "image": "https://example.com/images/mercedes_car_19.jpg"
+      },
+      {
+        "name": "Mercedes Car 20",
+        "model": "MERCEDES-120",
+        "price": "\u20b925 lakh",
+        "image": "https://example.com/images/mercedes_car_20.jpg"
+      }
+    ]
+  }
+}

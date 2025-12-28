@@ -1,38 +1,106 @@
-.App {
+.navbar-nav {
+  margin-left: auto;
+  gap: 50px;
+}
+
+#bg {
+  background-color: rgb(49, 48, 48);
+}
+
+.active {
+  border-bottom: 2px solid rgb(255, 255, 255);
+  padding-bottom: 2px;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+  margin-right: 20px;
+}
+
+#name {
+  font-family: "Nosifer";
+  font-weight: 400;
+  font-style: normal;
+}
+
+.center-img {
+  display: block;
+  margin: 0 auto;
+  width: 75%;
+  margin-top: 10px;
+}
+
+.prop_div {
+  margin-top: 10px;
+  text-align: center;
+  margin: auto;
+}
+
+.logo_btn:hover {
+  transform: scale(1.06);
+}
+
+.map:hover {
+  /* background-color: deepskyblue; */
+  box-shadow: 0 5px 20px rgba(255, 136, 1, 0.868);
+  transform: scale(1.06);
+  transition: smooth 0.3s;
+}
+
+.map {
+  box-shadow: 2px 2px 2px rgba(92, 9, 9, 0.479);
+}
+
+.card {
+  width: auto;
+  height: auto;
+  border: 2px solid greenyellow;
+}
+
+h1 {
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.img-notfound {
+  width: 90%;
+  height: 80%;
+  border-radius: 30px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.notpagebox {
+  width: 90%;
+  height: 300px;
+  border: 2px solid black;
+  margin: auto;
+  border-radius: 20px;
+  text-align: justify;
+  padding: 30px;
+  box-shadow: 0px 0px 20px red;
+  /* box-shadow: -3px 3px 3px red; */
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.noth1 {
+  color: aqua;
+  font-weight: bold;
+  text-shadow: 3px 3px 3px red;
 }
 
-.App-link {
-  color: #61dafb;
+.noth2 {
+  color: rgb(141, 141, 163);
+  font-weight: bold;
+  text-shadow: 1px 1px 3px rgba(0, 255, 255, 0.642);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+body {
+  background-color: black;
+  transition: smooth 0.3s;
+}
+
+.h {
+  height: 100%;
+}
+
+.navbar-toggler-icon {
+  filter: invert(0);   /* makes the icon white */
 }
